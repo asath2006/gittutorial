@@ -1,0 +1,75 @@
+Comments & Usage
+
+Check SSH connection
+
+ssh -T git@github.com
+
+
+✅ Verifies you can connect to GitHub via SSH.
+
+Initialize or reinitialize a repo
+
+git init
+
+
+✅ Starts a Git repository in the folder.
+
+Add and commit files
+
+git add .
+git commit -m "message"
+
+
+✅ Stages and commits changes.
+
+Add remote repository
+
+git remote add origin <SSH-URL>
+git remote -v
+
+
+✅ Connects local repo to GitHub. Skip if already exists.
+
+Push branch to GitHub
+
+git push -u origin main
+git push origin work
+
+
+✅ Uploads local commits to remote branches.
+
+Switch to another branch
+
+git checkout work
+git checkout main
+
+
+✅ Moves between branches.
+
+Merge branches
+
+git merge work
+
+
+✅ Integrates changes from another branch (work → main).
+
+Delete local branch
+
+git branch -d hr
+
+
+✅ Safely deletes a local branch.
+
+Delete remote branch
+
+git push origin --delete hr
+
+
+✅ Removes branch from GitHub.
+
+Create local branch from remote
+
+git checkout -b hr origin/hr
+
+
+✅ Tracks a remote branch locally.
